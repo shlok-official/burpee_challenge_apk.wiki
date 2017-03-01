@@ -33,4 +33,4 @@ Upon installing the app creates two icons on phone.
 
 ***
 
-**IMAGES**:![](https://goo.gl/photos/uBgw1iJpCAQibb3r5)
+**IMAGES**:![IMAGE-1](https://goo.gl/photos/9ftJuu5PrciJtKFo6)
