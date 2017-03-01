@@ -31,6 +31,3 @@ Upon installing the app creates two icons on phone.
 
 **Authors**: > Shlok Dixit/Mayank Ranjan Dayal: GIT[https://github.com/mayankrd](Mayank Ranjan Dayal)
 
-***
-
-**IMAGES**:![IMAGE-1](https://goo.gl/photos/9ftJuu5PrciJtKFo6)
